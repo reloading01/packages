@@ -1,0 +1,19 @@
+Package: certstream-server-rust
+Version: 1.8.1-1
+Architecture: amd64
+Maintainer: reloading01 <reloading01@users.noreply.github.com>
+Installed-Size: 14298
+Depends: ca-certificates
+Filename: pool/main/c/certstream-server-rust/certstream-server-rust_1.8.1-1_amd64.deb
+Size: 4337452
+MD5sum: 56c532078e4be634686507f23cae2ae6
+SHA1: 9181439c90d1e4fcb57fa257d3e013ff8ec401ce
+SHA256: f0f00ddef5c5e4688b171754782868adde4dc1a0477669a541aabec69e0401a0
+Section: net
+Priority: optional
+Homepage: https://certstream.dev
+Description: High-performance Certificate Transparency log streaming server
+ Monitors every Certificate Transparency log Chrome trusts and streams newly
+ issued TLS certificates over WebSocket and SSE. Speaks both RFC 6962 and the
+ static-ct-api tile protocol from a single binary.
+
